@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Model / cache files
+*.pt
+*.bin
+*.safetensors
+~/.cache/
+
+# Tokens / secrets
+token.json
+*.huggingface
+
+# OS
+.DS_Store
+Thumbs.db
